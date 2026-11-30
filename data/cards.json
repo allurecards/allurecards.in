@@ -14,12 +14,18 @@
     "watermarkSize": "medium",
     "watermarkPath": "assets/cards/watermark_white.png",
     "images": [
-      "assets/cards/al-065-1.jpg"
+      "assets/cards/al-065-1.jpg",
+      "assets/cards/al-065-2.jpg",
+      "assets/cards/al-065-3.jpg"
     ],
     "originals": [
-      "assets/cards/original/al-065-1.jpg"
+      "assets/cards/original/al-065-1.jpg",
+      "assets/cards/original/al-065-2.jpg",
+      "assets/cards/original/al-065-3.jpg"
     ],
     "imageWatermarks": [
+      null,
+      null,
       null
     ]
   },
