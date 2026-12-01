@@ -1,5 +1,35 @@
 [
   {
+    "id": "AL 070",
+    "category": "VELVET HUES",
+    "price": 38,
+    "featured": false,
+    "minOrder": 100,
+    "size": "195MM X 195 MM",
+    "material": "300 gsm ULTRA SMOOTH TEXTURED WHITE",
+    "description": "PREMIUM DIGITAL PRINTING",
+    "extraCharges": [],
+    "applyWatermark": true,
+    "watermarkPos": "bottom-left",
+    "watermarkSize": "medium",
+    "watermarkPath": "assets/cards/watermark_white.png",
+    "images": [
+      "assets/cards/al-070-1.jpg",
+      "assets/cards/al-070-2.jpg",
+      "assets/cards/al-070-3.jpg"
+    ],
+    "originals": [
+      "assets/cards/original/al-070-1.jpg",
+      "assets/cards/original/al-070-2.jpg",
+      "assets/cards/original/al-070-3.jpg"
+    ],
+    "imageWatermarks": [
+      null,
+      null,
+      null
+    ]
+  },
+  {
     "id": "AL 068",
     "category": "VELVET HUES",
     "price": 38,
