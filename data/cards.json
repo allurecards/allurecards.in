@@ -11,7 +11,7 @@
     "extraCharges": [],
     "applyWatermark": true,
     "watermarkPos": "center",
-    "watermarkSize": "small",
+    "watermarkSize": "medium",
     "watermarkPath": "assets/cards/watermark_white.png",
     "images": [
       "assets/cards/al-072-1.jpeg",
